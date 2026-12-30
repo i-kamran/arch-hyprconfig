@@ -51,3 +51,4 @@ eval "$(zoxide init --cmd cd zsh)"      # Zoxide for directory navigation
 
 # PATH=~/.console-ninja/.bin:$PATH
 # export PATH=~/.npm-global/bin:$PATH
+eval "$(direnv hook zsh)"

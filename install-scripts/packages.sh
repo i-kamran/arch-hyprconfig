@@ -33,7 +33,7 @@ PACKAGES=(
     "hyprlock"                        # Hyprland screen lock utility
     "mako"                            # Lightweight notification daemon for Wayland
     "waybar"                          # Highly customizable Wayland bar for Sway and Hyprland
-    "swww"                            # Wallpaper utility for Hyprland
+    "awww"                            # Wallpaper utility for Hyprland
     "xdg-desktop-portal-hyprland"     # XDG desktop portal backend for Hyprland
     "archlinux-xdg-menu"              # XDG menu for arch, enables 'open with' in dolphin
     "rofi-wayland"                    # Window switcher, application launcher, and dmenu replacement (Wayland)
@@ -55,6 +55,9 @@ PACKAGES=(
     "brightnessctl"                   # Utility to control screen brightness
     "btop"                            # Resource monitor (top/htop alternative)
     "fastfetch"                       # Neofetch-like system information tool
+    "eza"                             # Modern replacement for ls with colors, icons and git status
+    "uv"                              # Fast Python package and project manager
+    "python-poetry"                   # Python dependency management and packaging tool
     "zoxide"                          # Smarter cd command, a replacement for `cd` command
     "bat"                             # Cat clone with syntax highlighting and Git integration
     "tldr"                            # Simplified and community-driven man pages
@@ -63,8 +66,9 @@ PACKAGES=(
     "zip"                             # Package and compress (archive) files into a Zip archive
     "unzip"                           # Extract files/directories from Zip archives
     "less"                            # Utility to read file contents
-    "direnv"                          # Auromatic environment variable manager
+    "direnv"                          # Automatic environment variable manager
     "udisks2"                         # Disk management service for mounting and ejecting drives
+    "keyd"                            # System-wide key remapping daemon
 
     #######################
     ### Display Manager ###
@@ -144,6 +148,7 @@ PACKAGES=(
     ###########################
     "neovim"                          # Modern text editor, designed for extensibility and embeddability
     "nodejs"                          # Server-side JavaScript platform
+    "tree-sitter-cli"                 # Command line tool for building and testing Tree-sitter parsers
     "npm"                             # JavaScript and Node.js package manager
     "shellcheck"                      # Shell script static analysis tool
     "cppcheck"                        # Cppcheck is a static analysis tool for C/C++ code 
