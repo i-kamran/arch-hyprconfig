@@ -35,7 +35,7 @@ else
 fi
 
 # Enable ly service system-wide
-if sudo systemctl enable ly.service; then
+if sudo systemctl disable getty@tty2.service && sudo systemctl enable ly@tty2.service; then
     print_green "LY service enabled successfully."
 else
     print_red "Failed to enable LY service."
