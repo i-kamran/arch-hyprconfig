@@ -1,7 +1,7 @@
 [core]
     autocrlf = input
-    eol = lf
     editor = nvim
+    pager = cat
 
 [alias]
     st = status
@@ -14,8 +14,34 @@
 [init]
     defaultBranch = main
 
+[user]
+    name = i-kamran
+    email = ibragimovkmrn@gmail.com
+    signingkey = 5E765CDA5DCE6CF0
+
+[commit]
+    gpgSign = true
+
 [diff]
-    tool = nvim
+    tool = p4merge
+
+[difftool]
+    prompt = false
 
 [difftool "nvim"]
-    cmd = "nvim -d $LOCAL $REMOTE"
+    cmd = nvim -d \"$LOCAL\" \"$REMOTE\"
+
+[difftool "p4merge"]
+    cmd = p4merge \"$LOCAL\" \"$REMOTE\"
+
+[merge]
+    tool = p4merge
+
+[mergetool]
+    prompt = false
+    keepBackup = false
+    keepTemporaries = false
+
+[mergetool "p4merge"]
+    cmd = p4merge \"$BASE\" \"$LOCAL\" \"$REMOTE\" \"$MERGED\"
+    trustExitCode = false
