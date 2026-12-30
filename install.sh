@@ -83,15 +83,14 @@ echo
 echo "Add kbuildsycoca service"
 make_exec_and_run "$config_scripts_dir/add-kbuildsycoca-service.sh"
 
-# Add kbuildsycoca service 
-echo
-echo "Add wayland support for Noi"
-make_exec_and_run "$config_scripts_dir/yazi-config.sh"
-
 # Create symlinks with stow
 echo
 echo "Copying configs"
 make_exec_and_run "$config_scripts_dir/stow.sh"
+
+echo
+echo "Install yazi"
+make_exec_and_run "$config_scripts_dir/yazi-config.sh"
 
 # Create fstab enties
 echo "Add devices to fstab"

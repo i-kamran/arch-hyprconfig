@@ -64,6 +64,7 @@ PACKAGES=(
     "unzip"                           # Extract files/directories from Zip archives
     "less"                            # Utility to read file contents
     "direnv"                          # Auromatic environment variable manager
+    "udisks2"                         # Disk management service for mounting and ejecting drives
 
     #######################
     ### Display Manager ###
