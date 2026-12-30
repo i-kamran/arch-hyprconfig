@@ -1,32 +1,32 @@
 [opener]
 edit = [
-  { run = '${EDITOR:-nvim} "$@"', desc = "$EDITOR", block = true, for = "unix" },
+  { run = '${EDITOR:-nvim} %s', desc = "$EDITOR", block = true, for = "unix" },
 ]
 
 reveal = [
-  { run = 'xdg-open "$(dirname "$1")"', desc = "Reveal", for = "linux" },
-  { run = '''exiftool "$1"; echo "Press enter to exit"; read _''', block = true, desc = "Show EXIF", for = "unix" },
+  { run = 'xdg-open %d1', desc = "Reveal", for = "linux" },
+  { run = '''exiftool %s1; echo "Press enter to exit"; read _''', block = true, desc = "Show EXIF", for = "unix" },
 ]
 
 extract = [
-  { run = 'ya pub extract --list "$@"', desc = "Extract here", for = "unix" },
+  { run = 'ya pub extract --list %s', desc = "Extract here", for = "unix" },
 ]
 
 play = [
-  { run = 'haruna "$@"', orphan = true, for = "unix" },
-  { run = '''mediainfo "$1"; echo "Press enter to exit"; read _''', block = true, desc = "Show media info", for = "unix" },
+  { run = 'haruna %s', orphan = true, for = "unix" },
+  { run = '''mediainfo %s1; echo "Press enter to exit"; read _''', block = true, desc = "Show media info", for = "unix" },
 ]
 
 exec = [
-  { run = 'sh "$1"', desc = "Run script", block = true, for = "unix" },
+  { run = 'sh %s1', desc = "Run script", block = true, for = "unix" },
 ]
 
 pdf = [
-  { run = 'zathura "$@"', desc = "Open with Zathura", for = "unix" },
+  { run = 'zathura %s', desc = "Open with Zathura", for = "unix" },
 ]
 
 image = [
-  { run = 'gwenview "$@"', desc = "Open with Gwenview", for = "unix" },
+  { run = 'gwenview %s', desc = "Open with Gwenview", for = "unix" },
 ]
 
 [open]
@@ -37,7 +37,7 @@ rules = [
   { mime = "image/*", use = ["image", "reveal"] },
   { mime = "video/*", use = ["play", "reveal"] },
   { mime = "audio/*", use = ["play", "reveal"] },
-  { mime = "inode/directory", use = "reveal" },
+  { mime = "inode/directory", use = ["reveal"] },
   { mime = "application/zip", use = ["extract", "reveal"] },
   { mime = "application/x-tar", use = ["extract", "reveal"] },
   { mime = "application/x-rar", use = ["extract", "reveal"] },
