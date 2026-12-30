@@ -86,7 +86,7 @@ make_exec_and_run "$config_scripts_dir/add-kbuildsycoca-service.sh"
 # Add kbuildsycoca service 
 echo
 echo "Add wayland support for Noi"
-make_exec_and_run "$config_scripts_dir/noi-wayland-support.sh"
+make_exec_and_run "$config_scripts_dir/yazi-config.sh"
 
 # Create symlinks with stow
 echo

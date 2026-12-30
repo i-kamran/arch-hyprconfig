@@ -42,6 +42,15 @@ else
     print_red "Failed to copy configuration files to $HOME."
     success=false
 fi
+# Copy keyd config 
+if sudo cp "$config_source/default.conf" "/etc/keyd"; then
+    print_green "Configuration files copied to /etc/keyd/default.conf successfully."
+else
+    print_red "Failed to copy keyd configuration files to /etc/keyd/default.conf."
+    success=false
+fi
+
+
 
 # Print a final message based on the success or failure of the operations
 echo

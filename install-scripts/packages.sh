@@ -24,7 +24,6 @@ PACKAGES=(
     ### Browsers ###
     ################
     "firefox"                         # Web browser
-    "zen"                             # Better firefox-based browser
     
     ############################
     ### Wayland & Compositor ###
@@ -194,4 +193,5 @@ AUR_PACKAGES=(
     ### Misc ###
     ############
     "r-quick-share"                   # Quick share for Linux
+    "zen-browser-bin"                             # Better firefox-based browser
 )
